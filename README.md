@@ -2,7 +2,7 @@
 
 A bilingual (English / العربية) platform for Saudi events. Organizers post one request for event supplies, suppliers in that service send quotes, and the organizer approves the best one.
 
-CS2111 Fall 2026 final project. Built with HTML, CSS, JavaScript, PHP (MySQLi) and MySQL/MariaDB.
+ Built with HTML, CSS, JavaScript, PHP (MySQLi) and MySQL/MariaDB.
 
 ---
 
