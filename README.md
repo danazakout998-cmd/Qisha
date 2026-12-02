@@ -107,11 +107,4 @@ qisha/
 - **Animations** are turned off automatically for anyone who has "reduce motion" set on their device.
 - **Smooth scrolling** uses the Lenis library from a CDN, so it needs internet. Without internet the site works the same, just with normal scrolling.
 
-## 8. Video ideas for the presentation
 
-1. **The 30-second story:** Sara logs in, posts a request for 200 coffee cups in Riyadh, and logs out. The coffee supplier logs in and sends a quote. Sara logs back in, compares the quotes (Best price badge) and approves one. The request closes.
-2. **Arabic switch:** on the home page, click العربية and show the whole site flipping to right-to-left.
-3. **Validation:** submit an empty form, show the red messages in both languages, then fix the fields one by one.
-4. **Admin powers:** log in as admin, delete a request, and add a new service.
-5. **Responsive:** resize the browser from desktop to phone and open the burger menu.
-6. **phpMyAdmin:** show the 4 tables, then open the `quotes` table before and after approving, so the status changes are visible.
