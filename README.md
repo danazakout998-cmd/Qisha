@@ -1,8 +1,13 @@
+
+
 # Qisha — event supplies, one request, every quote
 
 A bilingual (English / العربية) platform for Saudi events. Organizers post one request for event supplies, suppliers in that service send quotes, and the organizer approves the best one.
 
  Built with HTML, CSS, JavaScript, PHP (MySQLi) and MySQL/MariaDB.
+
+ ## Live Demo
+🔗 **Live Platform:** [Qisha Platform](http://qisha-app.infinityfreeapp.com/index.php)
 
 ---
 
